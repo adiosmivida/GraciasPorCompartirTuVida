@@ -564,7 +564,7 @@
         </div>
 
         <div id="buttons" class="buttons-container">
-            <a href="Despedida.html" id="continue-btn" class="btn btn-primary">Leer / Continuar</a>
+            <a href="Despedida.html" id="continue-btn" class="btn btn-primary">Leer</a>
             <button id="close-btn" class="btn btn-secondary">Tomar un respiro</button>
         </div>
 
@@ -581,14 +581,14 @@
 
     <!-- Pantalla en negro con mensaje que aparece y desaparece -->
     <div id="closed-screen" class="closed-overlay">
-        <p id="closed-msg">Está bien, respeto tu decisión.<br>Cuídate mucho y que tengas una linda vida. :)</p>
+        <p id="closed-msg">Está bien, es normal no sentirse lista.<br>Cuídate mucho y recuerda que estoy orgulloso de ti. :)</p>
     </div>
 
     <!-- Escena del video en pantalla completa (sin sonido propio) y su música dedicada -->
     <!-- preload="none" al inicio para que no compitan con la carga inmediata del audio de index -->
     <div id="video-scene" class="video-scene">
         <div id="respiro-top-msg" class="respiro-top-msg">
-            Esta bien tomarse un respiro y pensar las cosas, todos necesitamos espacio aunque se sienta solitario, esta sera mi ultima acción por ti
+            Esta bien tomarse un respiro y pensar las cosas, todos necesitamos espacio aunque se sienta solitario, es lo mejor que puedo hacer desde la distancia. 
         </div>
         <video id="respiro-video" src="video_respiro.mp4" muted loop playsinline preload="none"></video>
     </div>
@@ -605,7 +605,7 @@
         // =========================================================================
         // CONFIGURACIÓN DE LA FRASE Y VELOCIDAD
         // =========================================================================
-        const frase = 'Aquí esta mi ultima confesión, dale en continuar para leer todo si te sientes bien con esto... :)';
+        const frase = 'Aquí esta mi ultima confesión, si estas bien con esto puedes continuar o tomarte un respiro...';
         const tiempoEntrePalabrasMs = 340; // Milisegundos entre cada palabra
 
         const textContainer = document.getElementById('confession-text');
